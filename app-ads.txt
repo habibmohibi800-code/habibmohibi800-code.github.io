@@ -1,1 +1,16 @@
 
+#Appodeal
+appodeal.com, 266088, DIRECT
+
+#BidMachine
+bidmachine.io,1,DIRECT
+bidmachine.io,466,DIRECT
+
+#Bigo
+bigo.sg,1112518,reseller
+
+#Yandex
+yandex.com,302446435,reseller
+
+#AppLovin
+applovin.com,a97e4a2a60836795b8e1433cefd17f30,RESELLER
